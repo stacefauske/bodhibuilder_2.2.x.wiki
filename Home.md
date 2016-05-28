@@ -1,6 +1,7 @@
 TODO
 - Change the "dist only" options to be available in backup mode too
   (I'm thinking the language and custom grub options will be helpful in backup mode too)
+- Add an option to use either the default skel or the setup of the current user in dist mode.
 - Add bb-gtk.desktop file to /usr/share/applications/ ...???
 
 DONE
