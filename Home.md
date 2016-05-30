@@ -1,5 +1,4 @@
 TODO
-- Add a checkbox option to use either the default skel or the setup of the current user as skel -- in dist mode.
 - Add bb-gtk.desktop file to /usr/share/applications/ ...???
 
 DONE
