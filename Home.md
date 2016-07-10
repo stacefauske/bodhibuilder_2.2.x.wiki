@@ -1,6 +1,7 @@
 TODO
 - Add a file for custom repo's.
-- Get the UEFI grub.cfg working with a Memtest, xforcevesa, & Boot HD. (???)
+- Get the UEFI grub.cfg working with a Memtest, xforcevesa, & Boot HD. (??? not sure if all those are possible ???)
+- Create 'cdfs' & 'iso' options for backup mode too. (???)
 
 DONE
 - Add support for other display managers other than LightDM
