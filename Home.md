@@ -1,7 +1,7 @@
 TODO
 - Add a file for custom repo's.
 - Get the UEFI grub.cfg working with a Memtest, xforcevesa, & Boot HD.
-- Get Boot HD working in isolinux.
+- Get Boot HD working in isolinux for VirtualBox. (???)
 
 DONE
 - Add support for other display managers other than LightDM
