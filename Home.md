@@ -1,5 +1,5 @@
 TODO
-- Add a file for custom repo's.
+- Add a file for custom repo's --OR-- add it to /etc/bodhibuilder.conf.
 - Get the UEFI grub.cfg working with a Memtest, xforcevesa, & Boot HD. (??? not sure if all those are possible ???)
 - Create 'cdfs' & 'iso' options for backup mode too. (???)
 
