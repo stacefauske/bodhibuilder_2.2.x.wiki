@@ -3,6 +3,7 @@ TODO
 - Get the UEFI grub.cfg working with a Memtest, xforcevesa, & Boot HD. (??? not sure if all those are possible ???)
 - Create 'cdfs' & 'iso' options for backup mode too. (???)
 - Do not overwrite an existing conf file.
+- Add line "GRUB_GFXPAYLOAD_LINUX=auto" to file /etc/bodhibuilder/grub/grub.bodhi. (And see if I can add it to /etc/bodhibuilder/uefi/boot/grub/grub.cfg as well.) 
 
 DONE
 - Add support for other display managers other than LightDM
