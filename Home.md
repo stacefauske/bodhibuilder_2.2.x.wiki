@@ -1,5 +1,4 @@
 TODO
-- Add a file for custom repo's --OR-- add it to /etc/bodhibuilder.conf.
 - Get the UEFI grub.cfg working with a Memtest, xforcevesa, & Boot HD. (??? not sure if all those are possible ???)
 - Create 'cdfs' & 'iso' options for backup mode too. (???)
 - Do not overwrite an existing conf file.
@@ -13,3 +12,6 @@ DONE
 - Change the "dist only" options to be available in backup mode too
   (I'm thinking the language and custom grub options will be helpful in backup mode too)
 - Boot to HD working in isolinux for VirtualBox.
+- Added file /etc/bodhibuilder/apt/custom_repos for custom repo's.
+  Add custom repositories and the comments for them to this file, and during firstboot
+  of the newly installed OS, this entire file will be appended to /etc/apt/sources.list.
