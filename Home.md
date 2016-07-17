@@ -2,7 +2,6 @@ TODO
 - Get the UEFI grub.cfg working with a Memtest, xforcevesa, & Boot HD. (??? not sure if all those are possible ???)
 - Create 'cdfs' & 'iso' options for backup mode too. (???)
 - Do not overwrite an existing conf file.
-- Add line "GRUB_GFXPAYLOAD_LINUX=auto" to file /etc/bodhibuilder/grub/grub.bodhi.
 - Remove e_randr files if they exist in ~/.e/  (Needs testing in all arch's to see if it's safe to do this).
 - Get EFI boot & install working with 32-bit.
 
@@ -16,3 +15,4 @@ DONE
 - Added file /etc/bodhibuilder/apt/custom_repos for custom repo's.
   Add custom repositories and the comments for them to this file, and during firstboot
   of the newly installed OS, this entire file will be appended to /etc/apt/sources.list.
+- Added line "GRUB_GFXPAYLOAD_LINUX=auto" to file /etc/bodhibuilder/grub/grub.bodhi.
