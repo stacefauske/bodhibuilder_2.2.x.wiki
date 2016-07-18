@@ -16,4 +16,4 @@ DONE
   of the newly installed OS, this entire file will be appended to /etc/apt/sources.list.
 - Added line "GRUB_GFXPAYLOAD_LINUX=auto" to file /etc/bodhibuilder/grub/grub.bodhi.
 - Remove bodhibuilder from menu in live cd.
-- Do not overwrite an existing conf file.
+- Prompt to change an edited conf file on bodhibuilder install.
