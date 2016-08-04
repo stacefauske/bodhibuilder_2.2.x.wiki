@@ -4,6 +4,7 @@ TODO
 - Remove e_randr files if they exist in ~/.e/  (Needs testing in all arch's to see if it's safe to do this).
 - Get EFI boot & install working with 32-bit.
 - Can someone confirm whether or not an ISO created by this script will boot on a Mac?
+- Determine whether to use sudo or gksudo in the ubiquity icon based on something. (Like maybe the desktop? Not sure at the moment.)
 
 DONE
 - Add support for other display managers other than LightDM
