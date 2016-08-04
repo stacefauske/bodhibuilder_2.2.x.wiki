@@ -19,3 +19,4 @@ DONE
 - Added line "GRUB_GFXPAYLOAD_LINUX=auto" to file /etc/bodhibuilder/grub/grub.bodhi.
 - Remove bodhibuilder from menu in live cd.
 - Prompt to change an edited conf file on bodhibuilder install.
+- Use xorriso to create all ISOs. No more genisoimage for ISO creation. 
