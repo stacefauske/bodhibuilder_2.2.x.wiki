@@ -4,8 +4,7 @@ TODO
 - Remove e_randr files if they exist in ~/.e/  (Needs testing in all arch's to see if it's safe to do this).
 - Get EFI boot & install working with 32-bit.
 - Can someone confirm whether or not an ISO created by this script will boot on a Mac?
-- Determine whether to use sudo or gksudo in the ubiquity icon based on something. (Like maybe the desktop? Not sure at the moment. But in testing, Enlightenment has required sudo, while Mate has required gksudo. If gksudo is used in enlightenment, it prompts for a password. But if sudo is used in Mate, the installer won't even run from the icon.)
-- Add support for builds in OS's that are booting in UEFI mode. (Builds in UEFI booted buntu's are not currently supported. Their resulting ISO's have been proven to install to another UEFI system ok, but will not successfully install to a legacy/BIOS system.)
+- Add support for BB builds in *buntu OS's that are booting in UEFI mode. (Builds in UEFI booted *buntu's are not currently fully supported. Their resulting ISO's have been proven to install to another UEFI system ok, but will not successfully install to a legacy/BIOS system. It fails to install the bootloader - t/s is inwork.)
 
 DONE
 - Add support for other display managers other than LightDM
