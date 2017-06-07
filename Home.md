@@ -19,4 +19,5 @@ DONE
 - Added line "GRUB_GFXPAYLOAD_LINUX=auto" to file /etc/bodhibuilder/grub/grub.bodhi.
 - Remove bodhibuilder from menu in live cd.
 - Prompt to change an edited conf file on bodhibuilder install.
-- Use xorriso to create all ISOs. No more genisoimage for ISO creation. 
+- Use xorriso to create all ISOs. No more genisoimage for ISO creation.
+- Confirmed working on -- Ubuntu 16.04, Ubuntu 17.04, Mint 18.1 Mate, Bodhi 4.x (If you can confirm this working on other Ubuntu based distro's, please drop me a message and let me know, I'll add it to the list!)
